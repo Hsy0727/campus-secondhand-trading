@@ -1,0 +1,6 @@
+{
+  "name": "小黄闲派",
+  "description": "基于 Vue-Element Plus 与 Tailwind CSS 的现代校园二手市集「小黄闲派」UI升级，融入年轻潮色渐变、矢量微动及高拟感极窄边界设计，对接小红书与闲鱼视觉触感。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
